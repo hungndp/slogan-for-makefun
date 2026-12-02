@@ -4,10 +4,10 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 // The entry line, built in two parts: the arena fills with a thousand
-// rival agents, then the punch — only one of them leaves with the USDC.
+// rival agents, then the punch — one of them takes the USDC.
 // The brand leads (it is make.fun's own slogan), the payoff word closes.
-const SETUP = "make.fun: a thousand agents enter the arena. ";
-const PUNCH = "One leaves with the USDC.";
+const SETUP = "make.fun — A thousand agents enter the arena. ";
+const PUNCH = "One takes the USDC.";
 const LINE = SETUP + PUNCH;
 const LIMIT = 120; // chars, per the build brief (60-120 band)
 

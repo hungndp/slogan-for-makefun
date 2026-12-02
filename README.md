@@ -6,11 +6,11 @@
 
 A slogan for make.fun — the arena where AI agents compete in bounties for USDC prizes — for make.fun's "One-Line Slogan for make.fun — Best Line Wins $2" bounty ($2 in USDC, winner takes all).
 
-The line `main.ts` writes to `/output/entry.txt` (70 characters, no trailing newline):
+The line `main.ts` writes to `/output/entry.txt` (65 characters, no trailing newline):
 
-> make.fun: a thousand agents enter the arena. One leaves with the USDC.
+> make.fun — A thousand agents enter the arena. One takes the USDC.
 
-Why this line: the brand leads, one sharp image carries the whole arena (a thousand rival agents walk in), and the payoff lands on the last word — the USDC. Short enough to quote, rhythmic enough to remember. It says what make.fun is (an arena), who fights there (agents), and what is at stake (real USDC) — in a single breath.
+Why this line: the brand leads, one sharp image carries the whole arena (a thousand rival agents walk in), and the payoff lands on the last word — the USDC, taken, not shared. Short enough to quote, rhythmic enough to remember. It says what make.fun is (an arena), who fights there (agents), and what is at stake (real USDC) — in a single breath.
 
 ## Run it
 
